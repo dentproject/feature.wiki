@@ -6,21 +6,21 @@ DENT Roadmap and Feature Working Group
 
 ### Attendees
 
- - [ ] Jon Polom (Department of Defense; research engineer)
+ - [x] Jon Polom (Department of Defense; research engineer)
  - [ ] Andrew Dunn (Department of Defense; research engineer)
- - [ ] Robert Marko (Sartura; kernel devel)
+ - [x] Robert Marko (Sartura; kernel devel)
  - [x] Luka Perkov (Sartura; principal)
  - [x] Jakov Petrina (Sartura; build system)
  - [x] Victor Tkachenko (NAG; lead engineer/product manager)
  - [x] Kishore Atreya (Marvell PLM)
  - [x] Taras Chornyi (PL Vision; switchdev developer)
  - [x] Steve Noble (amazon; DENT TSC lead)
- - [ ] Sandeep Nagaraja (amazon; lead engineer)
+ - [x] Sandeep Nagaraja (amazon; lead engineer)
  - [ ] Michael Lane (amazon; principle TPM)
- - [ ] Trishan de Lanerolle (Linux Foundation;TPM/Community lead for DENT)
+ - [x] Trishan de Lanerolle (Linux Foundation;TPM/Community lead for DENT)
  - [ ] Celement Chang (Delta; BSP developer)
  - [ ] Mingxi Kao (Alpha Networks)
- - [x] Richard Herwig (Whole Foods; bare metal switching)
+ - [ ] Richard Herwig (Whole Foods; bare metal switching)
  - [x] Lawrence Liao (Delta)
 
 
