@@ -1,9 +1,8 @@
-
 DENT Roadmap and Feature Working Group
 ===
 
+*Date ---* 2021 May 07
 *Zoom meeting  ---* https://zoom.us/meeting/register/tJMod-yvrD4rHtNIpPTosVOj571ECS_lrf8j
-*Etherpad (test) ---* https://etherpad.anuket.io/p/Dent__Features_April_30th_call
 
 ### Attendees
 
