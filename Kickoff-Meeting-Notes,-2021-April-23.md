@@ -1,4 +1,4 @@
-### Kickoff!
+# Kickoff!
 
  - Introductions
      - [x] Jon Polom (Department of Defense; research engineer)
@@ -16,7 +16,7 @@
      - [x] Mingxi Kao (Alpha Networks)
 
 
-### Concept
+# Concept
  - [Introduced here](https://lists.dent.dev/g/discuss-dev/message/32)
  - Interconnection to [Upstream Working Group](https://lists.dent.dev/g/discuss-dev/topic/82243172#38)
  - > With servers and workstations, we already are at the point that we exclude hardware with out-of-tree drivers. ([Donald Buczek](https://lists.dent.dev/g/discuss-dev/message/38))
@@ -25,7 +25,7 @@
  - Historically DENT has had feature prioritization based on engineering, this group can be a place that we channel the marketing, product, and business development into a set of engineering prioritizations.
 
 
-### Actions:
+# Actions:
 
  - Inquire with LF about market research that exists already (Ray mentioned?)
      - specifically terminology/categorization for industrial verticles
@@ -55,7 +55,7 @@
  - Follow up with Testing working group for conventions
 
 
-### Current features
+# Current features
 
 * Static / Dynamic
 * NetConf/OpenConfig – In FRR
@@ -114,7 +114,7 @@
 * IPv6 parity with IPv4
     * [ ] offload to hardware?
 
-### "New" features
+# "New" features
 
  - 802.1x
      - hardware offload for EAP
@@ -134,12 +134,12 @@
  - TCAM entry status
      - how many entries used/available
 
-### Enabling things
+## Enabling things
 
  - code peer review
  - how often to rebase on upstream?
 
-### Basic first steps
+## Basic first steps
 
  1. categorize and understand feature
      - plain OS integration

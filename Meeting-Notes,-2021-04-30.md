@@ -5,7 +5,7 @@ DENT Roadmap and Feature Working Group
 *Zoom meeting  ---* https://zoom.us/meeting/register/tJMod-yvrD4rHtNIpPTosVOj571ECS_lrf8j
 *Etherpad (test) ---* https://etherpad.anuket.io/p/Dent__Features_April_30th_call
 
-### Attendees
+# Attendees
 
  - [x] Jon Polom (Department of Defense; research engineer)
  - [ ] Andrew Dunn (Department of Defense; research engineer)
@@ -25,7 +25,7 @@ DENT Roadmap and Feature Working Group
  - [x] Lawrence Liao (Delta)
 
 
-### Agenda
+# Agenda
 
  - Market research
    - Linux Foundation
@@ -40,7 +40,7 @@ DENT Roadmap and Feature Working Group
  - Reviewed proposed roadmap from Marvell and discussed feature timing
 
 
-### "B Release" features (2021)
+## "B Release" features (2021)
 
  - ~~Static / Dynamic~~
  - **NetConf/OpenConfig – In FRR** (removed from release)
@@ -95,7 +95,7 @@ DENT Roadmap and Feature Working Group
  - IPv6 parity with IPv4
 
 
-### "C Release" features
+## "C Release" features
 
  - Network Access Control/802.1x
  - RADIUS and TACACS+ authentication
@@ -115,7 +115,7 @@ DENT Roadmap and Feature Working Group
    - how many entries used/available
  - ZTP
 
-### "D Release" features
+## "D Release" features
 
  - Captive Portal
  - MCLAG
@@ -124,7 +124,7 @@ DENT Roadmap and Feature Working Group
  - MACsec
  - VRF
 
-### "E Release" features
+## "E Release" features
 
  - IPFIX/sFlow
  - Web UI
