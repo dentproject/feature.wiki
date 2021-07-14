@@ -1,4 +1,3 @@
-
 DENT Roadmap and Feature Working Group
 ===
 
