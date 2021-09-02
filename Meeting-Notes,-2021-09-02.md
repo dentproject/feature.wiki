@@ -1,0 +1,68 @@
+DENT Roadmap and Feature Working Group
+===
+
+*Date ---* 2021 September 2
+*Zoom meeting  ---* https://zoom.us/meeting/register/tJMod-yvrD4rHtNIpPTosVOj571ECS_lrf8j
+
+# Attendees
+
+ - [x] Jon Polom (Department of Defense; research engineer)
+ - [ ] Andrew Dunn (Department of Defense; research engineer)
+ - [x] Robert Marko (Sartura; kernel devel)
+ - [x] Luka Perkov (Sartura; principal)
+ - [x] Jakov Petrina (Sartura; build system)
+ - [ ] Victor Tkachenko (NAG; lead engineer/product manager)
+ - [ ] Kishore Atreya (Marvell PLM)
+ - [x] Taras Chornyi (PL Vision; switchdev developer)
+ - [x] Steve Noble (amazon; DENT TSC lead)
+ - [ ] Sandeep Nagaraja (amazon; lead engineer)
+ - [ ] Michael Lane (amazon; principle TPM)
+ - [ ] Trishan de Lanerolle (Linux Foundation;TPM/Community lead for DENT)
+ - [ ] Celement Chang (Delta; BSP developer)
+ - [ ] Mingxi Kao (Alpha Networks)
+ - [ ] Richard Herwig (Whole Foods; bare metal switching)
+ - [ ] Lawrence Liao (Delta)
+ - [ ] Manodipto Ghose (Testing Working Group)
+ - [ ] Mike Ward (Accton)
+ - [ ] Moti Nisim (Marvell)
+ - [ ] Mickey Rachamim
+ - [ ] Robert Perry
+ - [ ] Naresh Kumar
+ - [ ] Krishnamurthy Mayya
+ - [ ] Moni Levy (nvidia)
+ - [ ] Jan Lubbe
+
+
+# Agenda
+
+ - New topics
+    - Review update to dentOS issue tracker with feature request issues
+    - "ONLP rewrite to use kernel subsystems"
+        - is this the best path to invest in?
+        - Setup follow-up meeting to discuss userspace platform management tools (IE: what ONLP does now)
+        - Take a high level look at what makes sense across wired switches, wireless APs, and any other device types the DENT project may want to support
+        - Steve Noble thinks ONLP shim is possible and best option at least in short term
+        - Sartura doesn't like obtrusiveness and complexity of ONLP and suggests examination of what is _minimally_ required to expose enough functionality for end users to develop exactly what they need
+        - Mellanox does not use ONLP on Spectrum platforms
+        - Participants: nvidia, Sartura, amazon, ...?
+    - Upstream focus as feature
+        - kernel upstream board support packages from ODMs instead of ONLP
+        - need to determine viability and how DENT project could/should support ODMs in achieving this
+        - possibly double edged sword?
+        - how to handle non-public platforms
+            - custom developed platforms
+            - proprietary to ODM
+            - etc
+
+# Actions
+
+ - [ ] Delta to provide PoE controller software specification
+ - [ ] Amazon to supply PoE daemon requirements
+ - [ ] Need to develop specification for 802.1x driver portion
+ - [ ] Create issue with build system evaluation criteria
+ - [ ] Develop vendor agnostic driver feature requirements list
+ - [ ] Marvell will update Prestera Switchdev wiki with current features (Moti)
+ - [ ] Create github issue in dentOS repo for support model discussion
+ - [ ] Setup follow-on platform configuration and support meeting
+
+
