@@ -1,4 +1,3 @@
-
 DENT Roadmap and Feature Working Group
 ===
 
@@ -70,5 +69,3 @@ DENT Roadmap and Feature Working Group
  - [ ] Create github issue in dentOS repo for platform support model discussion
  - [ ] ~~Setup follow-on platform configuration and support meeting~~ (duplicate)
  - [x] Setup Marvell driver development process discussion with Kishore and Moti (occurred)
-
-
