@@ -39,6 +39,9 @@ DENT Roadmap and Feature Working Group
         - inband updates
         - rollback
         - upgrade procedure
+    - inband managment
+      - ONIE support ?
+      - OS support?
     - New build system
         - onl base system is complex 
         - repitable builds
