@@ -45,7 +45,7 @@ DENT Roadmap and Feature Working Group
     - inband managment
       - ONIE support ?
       - OS support ?
-      - New platform with exente SDI for swved in ONIE
+      - New platform with exented storage for switchdev in ONIE
     - New build system
         - onl base system is complex 
         - repitable builds
@@ -56,7 +56,7 @@ DENT Roadmap and Feature Working Group
         - current buils is broken due to apt.opennetlinux.org
             - we have a backup in OCP server
         
-        ODM can write PCLP dribers but not kernel drivers(for now)
+        ODM can write ONLP drivers but not kernel drivers(for now)
             - need to get commitment from them(ODM) to support    
 
         - we need to have ONLP
@@ -70,9 +70,9 @@ DENT Roadmap and Feature Working Group
 
     - MRP (Media redundancy protocol)
 
-    TC persistance from Amazon
+    TC persistence from Amazon
         - Got ok from legal
-        - Carl to work on this,  Vincent to provie timeline 
+        - Carl to work on this,  Vincent to provide a timeline 
 
 
 
@@ -91,9 +91,9 @@ DENT Roadmap and Feature Working Group
 - 802.1x
 
     - SARTURA update:
-            - Documentation released for Replica platform in next few weks
+            - Documentation released for Replica platform in next few weeks
             - Implementation for replica only
-                - based on hostapd. Vlan approached is used
+                - based on hostapd. Vlan approach is used
             - Sartuta will take a look if they will integrate it to dentOS
                 - to be integrated after Replica is done  
     - Need FDB locking support (starting from LK 5.18). 
@@ -161,7 +161,7 @@ DENT Roadmap and Feature Working Group
 
 - [ ] Need to develop specifications for 802.1x driver portion
 
-- [ ] Amazon will provide source for TC persistence tool for review by working group members
+- [ ] Amazon will provide a source for TC persistence tool for review by working group members
 - [x] Get updates from Sartura about .1x implementation 
 - [ ] Need to get info from Marvell/Nvidia about IPv6 features supported
 - [ ] Need to fix an APT problem(current build is broken).
