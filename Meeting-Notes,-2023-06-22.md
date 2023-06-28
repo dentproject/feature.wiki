@@ -61,7 +61,7 @@ and use https://github.com/bisdn/bisdn.github.io as a baseline
 
 # PVST integration 
     extend Marvell driver to support PVST
-    use latest kernel infra to offload it
+    use the latest kernel infra to offload it
     - any sponsoring org
 
 # kernel upgrade or at least update
